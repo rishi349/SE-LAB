@@ -40,4 +40,5 @@ No test touches `data/ledger.db` or needs a `.env` file.
 | Idempotency (Phase 2/4 semantics) | `integration/test_idempotency.py`, `api/test_transfers_api.py::test_idempotent_replay_returns_original` |
 | Admin funding | `integration/test_admin_funding.py`, `api/test_history_admin_api.py::test_admin_funding_api` |
 | Ledger consistency | reconciliation `run_checks` asserted clean after concurrency tests |
+| Notifications (who gets what, no reason text, no duplicates on replay, failure never breaks a transfer, privacy, purge) | `integration/test_notifications.py`, `api/test_notifications_api.py` |
 | Reconciliation discrepancies | `integration/test_reconciliation.py` (deliberate corruption, read-only proof, FAILED run) |
