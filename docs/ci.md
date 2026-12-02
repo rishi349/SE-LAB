@@ -7,7 +7,7 @@ Triggers on pushes and pull requests to `main` and `dev`.
 | Job | Steps |
 |---|---|
 | **Secret scanning** | full-history checkout → gitleaks (`.gitleaks.toml` extends the default rules) → fail if any `.env` file is tracked |
-| **Ruff + Pytest** | set up Python 3.12 → `pip install -r requirements-dev.txt` → `ruff check .` → `ruff format --check .` → `pytest -q` |
+| **Ruff + Pytest** | set up Python 3.12 → `pip install -r requirements-dev.txt` → `ruff check .` → `ruff format --check .` → `pytest -q` → `python -m scripts.check_repo` |
 
 Any failing step fails the pipeline. CI uses a throwaway `JWT_SECRET`; tests create their
 own temporary databases, so nothing persists between runs.

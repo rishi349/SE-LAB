@@ -58,3 +58,6 @@ jobs:
 
       - name: Pytest
         run: pytest -q
+
+      - name: Second Brain, skills, ADRs and design doc check
+        run: python -m scripts.check_repo

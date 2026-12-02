@@ -25,4 +25,4 @@ htmlcov/
 .vscode/
 .idea/
 .DS_Store
-obsidian-vault/.obsidian/workspace*.json
+brain/.obsidian/workspace*.json

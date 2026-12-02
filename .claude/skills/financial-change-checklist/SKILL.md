@@ -5,6 +5,8 @@ description: Mandatory checklist for any change that touches money, balances, tr
 
 # Financial change checklist
 
+Background (distilled notes): [Ledger model](../../../brain/areas/ledger-model.md), [Idempotency](../../../brain/areas/idempotency.md), [Concurrency](../../../brain/areas/concurrency.md).
+
 Read `docs/financial-flows.md` and `docs/decisions.md` first. Then confirm every item:
 
 **Money**

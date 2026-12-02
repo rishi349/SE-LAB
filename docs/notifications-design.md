@@ -188,4 +188,4 @@ trade-off is explicit.
 - `README.md`: remove notifications from "Out of scope", add the new endpoints.
 - `docs/api.md`, `docs/database.md`, `docs/financial-flows.md` (one line on rule N1).
 - `docs/decisions.md`: add **D26**.
-- Obsidian: new note `Notifications.md`, link from `Home.md`.
+- Second Brain: `brain/areas/notifications.md`, linked from `brain/index.md`.

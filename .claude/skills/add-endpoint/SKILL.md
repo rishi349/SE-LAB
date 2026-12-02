@@ -5,6 +5,8 @@ description: How to add or change a REST endpoint in this FastAPI modular monoli
 
 # Add an endpoint
 
+Background (distilled notes): [Architecture overview](../../../brain/areas/architecture-overview.md), [Security model](../../../brain/areas/security-model.md).
+
 1. **Pick the module** under `app/modules/<feature>/`. Don't create a new module unless the
    feature is genuinely new.
 2. **Schema** (`schemas.py`): Pydantic model with `model_config = ConfigDict(extra="forbid")`.
