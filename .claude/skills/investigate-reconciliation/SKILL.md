@@ -5,6 +5,8 @@ description: Run reconciliation and investigate a COMPLETED_WITH_DISCREPANCIES o
 
 # Investigate reconciliation
 
+Background (distilled notes): [Reconciliation](../../../brain/areas/reconciliation.md), [Ledger model](../../../brain/areas/ledger-model.md).
+
 Reconciliation is read-only by design. **Never** edit `wallets`, `transactions` or
 `ledger_entries` to make a report go clean.
 

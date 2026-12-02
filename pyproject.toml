@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 [tool.ruff]
 line-length = 100
 target-version = "py312"
-extend-exclude = ["obsidian-vault"]
+extend-exclude = ["brain"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B", "UP", "S", "SIM"]
@@ -19,6 +19,7 @@ ignore = [
 "tests/**" = ["S101", "S105", "S106", "S608"]
 "app/modules/transactions/service.py" = ["S608"]  # WHERE clause built from fixed fragments only
 "app/modules/reconciliation/service.py" = ["S608"]
+"scripts/local_check.py" = ["S310", "S603"]  # fixed local commands and a localhost URL only
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

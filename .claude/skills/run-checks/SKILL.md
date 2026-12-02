@@ -5,6 +5,8 @@ description: Run the project's lint and test suite exactly as CI does. Use befor
 
 # Run checks
 
+Background (distilled notes): [Testing strategy](../../../brain/areas/testing-strategy.md), [Git workflow and CI](../../../brain/areas/git-workflow-ci.md).
+
 1. Activate the virtualenv (`source .venv/bin/activate`). If missing:
    `python3.12 -m venv .venv && pip install -r requirements-dev.txt`.
 2. Run, in order, stopping at the first failure:

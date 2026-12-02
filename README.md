@@ -41,6 +41,8 @@ Then open:
 ruff check .
 ruff format --check .
 pytest -q
+python -m scripts.check_repo   # brain, skills, ADRs, design doc
+python -m scripts.local_check  # local-check skill: build, test, start server, health check
 ```
 
 ---
@@ -81,11 +83,18 @@ scripts/               create_admin.py, purge_deactivated_accounts.py
 tests/                 unit/  integration/  api/
 docs/                  architecture, database, API, financial flows, security, testing, CI, decisions
 .claude/skills/        Agent Skills for working on this repo
-obsidian-vault/        Obsidian "second brain" engineering notes
+brain/                 Second Brain (Obsidian vault, PARA: inbox/projects/areas/resources/archive)
+skills/                Agent Skills: brain/brain-refine, brain/brain-query, local-check
 .github/workflows/     CI pipeline
 ```
 
 ## Documentation
+
+* **[Design document](docs/DESIGN.md)** — architecture, UML and ER diagrams (start here)
+* [Architecture Decision Records](docs/adr/README.md)
+* [Development plan and traceability](docs/development-plan.md)
+* [SRS v1.0](docs/srs/SRS-v1.0.md)
+* [Second Brain index](brain/index.md)
 
 * [Architecture](docs/architecture.md)
 * [Database](docs/database.md)

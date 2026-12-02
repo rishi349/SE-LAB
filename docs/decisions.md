@@ -1,5 +1,8 @@
 # Engineering decisions & assumptions
 
+> The significant decisions below are also written up as full ADRs in [adr/](adr/README.md),
+> each citing a distilled note in `brain/`. This file stays as the short register (D1–D29).
+
 This implementation was built from the **implementation prompt** (the explicit corrections),
 without access to the full combined 9-phase design document. Where the prompt was silent,
 the choice below was made using standard practice and kept as simple as possible.
