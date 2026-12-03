@@ -10,7 +10,7 @@ correct the owner and status columns before submission.**
 |---|---|---|---|
 | 1 — Requirements | Agree the baseline | SRS v1.0 (`docs/srs/`), vault, CI skeleton | Done (AGENTS.md, brain-ingest still open) |
 | 2 — Design | Architecture, UML/ER, ADRs, skills | `docs/DESIGN.md`, `docs/adr/`, `brain/`, `skills/`, this plan | In review |
-| 3 — Testing and CI | CI plan and results, simulate-transfer, defect log | `skills/simulate-transfer`, defect log, regression tests | Next |
+| 3 — Testing and CI | CI plan and results, simulate-transfer, defect log | `skills/simulate-transfer`, `docs/test-results.md`, `docs/defects.md`, regression tests | In review |
 | 4 — Review | Live demo FR-1…FR-5, release | Release tag, changelog, final evaluations | Later |
 
 ## 2. Task breakdown
@@ -28,7 +28,9 @@ correct the owner and status columns before submission.**
 | T9 | Root `AGENTS.md` (PC-5) | TBD | To do | — |
 | T10 | `brain-ingest` skill (SK-4) | TBD | To do | — |
 | T11 | GitHub issues for every task, release tags, changelog (PC-8, PC-9) | TBD | To do | — |
-| T12 | `simulate-transfer` skill (SK-3) | TBD | Stage 3 | — |
+| T12 | `simulate-transfer` skill (SK-3) | TBD | Done — real-server evaluation pending | `skills/simulate-transfer`, `tests/system/test_simulate_transfer_skill.py` |
+| T13 | FR-3.6 / 3.7 / 3.8 tests (closes DEF-04) | TBD | Done | `tests/integration/test_atomicity_and_lock_timeout.py`, `tests/api/test_lock_timeout_api.py` |
+| T14 | Generate test results (`python -m scripts.test_report`) | Each member | To do before submission | `docs/test-results.md` |
 
 ## 3. Traceability (requirement → design → code → tests → brain)
 

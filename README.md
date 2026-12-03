@@ -43,6 +43,8 @@ ruff format --check .
 pytest -q
 python -m scripts.check_repo   # brain, skills, ADRs, design doc
 python -m scripts.local_check  # local-check skill: build, test, start server, health check
+python -m scripts.simulate_transfer  # simulate-transfer skill: idempotency, race, reconciliation
+python -m scripts.test_report  # run everything and write docs/test-results.md
 ```
 
 ---

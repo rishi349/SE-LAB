@@ -85,6 +85,7 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Run the local-check skill.")
     parser.add_argument("--skip-tests", action="store_true", help="skip step 2 (pytest)")
     args = parser.parse_args(argv)
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows pipes
 
     results: list[tuple[str, str, str]] = []
 
