@@ -17,3 +17,4 @@ Append-only, newest last. Skill runs are recorded here (SK-5).
 | 2026-11-30 | Rishi | In-app notifications designed (decisions D26–D29) and merged (PRs #4, #5) → [[notifications]] |
 | 2026-12-02 | Team (AI-assisted) | Stage 2 restructure: `obsidian-vault/` → PARA `brain/`, notes distilled, design consolidated into `docs/DESIGN.md`, ADRs 0001–0015, skills added → [[2026-12-02-ai-session-stage-2-restructure]] |
 | 2026-12-02 | brain-refine (manual run) | Moved 17 notes into PARA folders, added frontmatter, rewrote wikilinks to new names, created [[index]], `check_repo` passing |
+| 2026-12-03 | Team (AI-assisted) | Stage 3: simulate-transfer skill, FR-3.6/3.7/3.8 tests, `scripts/test_report.py`, defects DEF-11–14, traceability updated → [[stage-3-testing]], [[2026-12-03-ai-session-stage-3-testing]] |

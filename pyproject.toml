@@ -19,7 +19,9 @@ ignore = [
 "tests/**" = ["S101", "S105", "S106", "S608"]
 "app/modules/transactions/service.py" = ["S608"]  # WHERE clause built from fixed fragments only
 "app/modules/reconciliation/service.py" = ["S608"]
-"scripts/local_check.py" = ["S310", "S603"]  # fixed local commands and a localhost URL only
+"scripts/local_check.py" = ["S310", "S603"]
+"scripts/simulate_transfer.py" = ["S310", "S603"]  # localhost URL and fixed commands only
+"scripts/test_report.py" = ["S603", "S607"]  # fixed local commands only  # fixed local commands and a localhost URL only
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

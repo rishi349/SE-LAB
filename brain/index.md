@@ -12,6 +12,9 @@ Open `brain/` as an Obsidian vault. Organised with **PARA** (PC-1). Every note f
 - [[stage-2-design]] — Stage 2 deliverables checklist
 - [[stage-2-review]] — what worked, what did not, what should change
 - [[stage-2-skill-evaluations]] — skill evaluation cases and results
+- [[stage-3-testing]] — Stage 3 deliverables checklist
+- [[stage-3-review]] — what testing taught us
+- [[stage-3-skill-evaluations]] — simulate-transfer and other Stage 3 evaluations
 
 ## Areas (ongoing responsibilities)
 **Money and ledger**
@@ -29,10 +32,12 @@ Open `brain/` as an Obsidian vault. Organised with **PARA** (PC-1). Every note f
 
 ## Inbox (raw, not yet refined)
 - [[2026-12-02-ai-session-stage-2-restructure]]
+- [[2026-12-03-ai-session-stage-3-testing]]
 
 ## Archive
 - [[README|Archive README]] — superseded design drafts and lab notes
 
 ## Outside the vault
 - Design doc: `docs/DESIGN.md` · ADRs: `docs/adr/` · SRS: `docs/srs/SRS-v1.0.md`
-- Skills: `skills/brain/brain-refine`, `skills/brain/brain-query`, `skills/local-check`
+- Skills: `skills/brain/brain-refine`, `skills/brain/brain-query`, `skills/local-check`, `skills/simulate-transfer`
+- Test results: `docs/test-results.md` · Defects: `docs/defects.md` · Traceability: `docs/traceability.md`
