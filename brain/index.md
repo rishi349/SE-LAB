@@ -15,6 +15,7 @@ Open `brain/` as an Obsidian vault. Organised with **PARA** (PC-1). Every note f
 - [[stage-3-testing]] — Stage 3 deliverables checklist
 - [[stage-3-review]] — what testing taught us
 - [[stage-3-skill-evaluations]] — simulate-transfer and other Stage 3 evaluations
+- [[2026-12-03-ai-session-stage-3-testing]] — Stage 3 AI session notes (distilled)
 
 ## Areas (ongoing responsibilities)
 **Money and ledger**
@@ -32,7 +33,6 @@ Open `brain/` as an Obsidian vault. Organised with **PARA** (PC-1). Every note f
 
 ## Inbox (raw, not yet refined)
 - [[2026-12-02-ai-session-stage-2-restructure]]
-- [[2026-12-03-ai-session-stage-3-testing]]
 
 ## Archive
 - [[README|Archive README]] — superseded design drafts and lab notes

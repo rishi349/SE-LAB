@@ -174,8 +174,8 @@ Manually evaluated skills (record who ran them and when):
 
 | Skill | Case | Expected | Result |
 |---|---|---|---|
-| brain-query (SK-6) | "Which tests prove a failed transfer rolls back?" | Cites `brain/areas/concurrency.md` and DEF-04 | Not yet run |
-| brain-refine (SK-5) | Refine `brain/inbox/2026-12-03-ai-session-stage-3-testing.md` | Note filed, index and log updated, `check_repo` passes | Not yet run |
+| brain-query (SK-6) | "Which tests prove a failed transfer rolls back?" | Cites `brain/areas/concurrency.md` and DEF-04 | PASS (Rishi via Antigravity / 2026-12-03) — answered from distilled notes citing `brain/areas/concurrency.md`, `brain/areas/testing-strategy.md`, `brain/projects/stage-3-review.md`, and `docs/defects.md` (DEF-04) |
+| brain-refine (SK-5) | Refine `brain/inbox/2026-12-03-ai-session-stage-3-testing.md` | Note filed, index and log updated, `check_repo` passes | PASS (Rishi via Antigravity / 2026-12-03) — moved note to `brain/projects/`, distilled frontmatter/links, updated `brain/index.md` and `brain/log.md`, `check_repo` OK |
 
 Evaluation history and stand-in runs: `brain/projects/stage-3-skill-evaluations.md`.
 
