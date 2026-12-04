@@ -39,10 +39,10 @@ Takes about 5–10 seconds. Exit code 0 = PASS, 1 = FAIL.
 
 ## Test results
 <!-- results:start -->
-_Last run: 2026-12-03 04:57 UTC · commit `228a12b` · Python 3.14.6 on Windows_
+_Last run: 2026-12-04 18:33 UTC · commit `e5e1d12` · Python 3.12.3 on Linux_
 
 ```text
-  PASS  1. create two test wallets: sender USR3VWEC6WFK0, recipient USR3TNB1ZWJHR
+  PASS  1. create two test wallets: sender USRM3YC879A8S, recipient USRJ76A2C2A50
   PASS  2. initial balances: sender ₹1,000.00, recipient ₹0.00
   PASS  3. transfer with idempotency key: HTTP 201, SUCCESS, ₹300.00
   PASS  4. replay does not create another transfer: HTTP 201, same transaction: True, Idempotent-Replayed: True, sender balance ₹700.00
