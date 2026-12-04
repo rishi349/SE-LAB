@@ -22,6 +22,7 @@
 | DEF-12 | PC-4 (citation check) | Verified (Stage 3) |
 | DEF-13 | Process (PR #4 packaging) | Fixed (no automated guard) |
 | DEF-14 | PC-10 (lint in CI) | Fixed |
+| DEF-15 | CI dependency mismatch (Linux vs local) | Fixed |
 
 ---
 
@@ -125,6 +126,17 @@
 - **Root cause:** Ruff detected first-party packages from the files on disk.
 - **Fix:** `known-first-party = ["app", "tests", "scripts"]` in `pyproject.toml` (commit `b90c8ae`).
 - **Regression test:** the CI `ruff check .` step.
+- **Status:** Fixed.
+
+### DEF-15: CI failed on Linux after merge while tests passed locally
+- **Requirement:** DC-7 (CI checks on all project work) and reproducible builds.
+- **Reproduction:** after merging `stage3-member-reviews` into `main` (commit `c660906`), the GitHub Actions "Ruff + Pytest" job failed at the Pytest step. Local `pytest -q` on Windows gave 185 passed. Ruff lint and format checks passed in CI.
+- **Expected:** CI result matches the local result.
+- **Actual:** CI (Linux, Python 3.12) installed newer unpinned dependency versions than the ones used locally, and the Pytest step exited with code 1. Failing test: see CI run 47389482086.
+- **Root cause:** dependency versions were not pinned, so CI and the developer machines used different versions of `fastapi` and `opentelemetry-api`.
+- **Fix:** pin `fastapi==0.165.0` and `opentelemetry-api==1.44.0` (commit `b5bcbef`, merged in PR #8, `1a85930`).
+- **Regression guard:** the pinned versions in the requirements files, checked by CI on every push. No new test was added.
+- **Verification:** CI run on `1a85930` completed with success.
 - **Status:** Fixed.
 
 ---
