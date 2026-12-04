@@ -41,3 +41,9 @@ member should add their own points before submission.
 
 ## Skill evaluations
 See [[stage-3-skill-evaluations]].
+
+## Member notes
+- **Sai Rishi Kowsik (`BT2024131`, Phases 1, 3, 5 — Foundation, Security, API):** Executed the full Stage 3 suite on Windows (`185 passed`), verified `simulate-transfer` (7/7 PASS) against a live Uvicorn server, and evaluated `brain-query` and `brain-refine`. Key takeaway: green CI alone is not enough when a merge puts files in the wrong path (DEF-13); checking real test counts and running `local-check` locally caught it.
+- **Tharun Sai Pranav (`BT2024168`, Phases 2, 4, 6 — Database, Transactions, Reconciliation):** Verified that `BEGIN IMMEDIATE` locking, `CHECK` constraints, and immutability triggers (`test_database.py`, `test_atomicity_and_lock_timeout.py`) enforce atomicity and block double-spending. Noted that DEF-02 (idempotency payload fingerprinting) remains an explicit open decision vs. the SRS.
+- **Pramod (`BT2024145`, Phases 2, 4, 6 — Database, Transactions, Reconciliation):** Confirmed that read-only reconciliation (`test_reconciliation.py`) detects balance tampering and unbalanced ledger entries without mutating data, and noted that a dedicated `FR-5.6` snapshot-isolation test is still a gap in `docs/traceability.md`.
+- **Rohith (`IMT2024055`, Phases 7, 8 — Testing & CI/CD):** Built and maintained the layered `pytest` suites (`unit`, `integration`, `api`) and GitHub Actions CI (`gitleaks`, `ruff`, `pytest`). Key takeaway: `scripts/test_report.py` and `scripts/check_repo.py` prevent stale test counts and broken vault/skill links from reaching `main`.
